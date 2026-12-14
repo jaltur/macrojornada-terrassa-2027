@@ -6,7 +6,7 @@ Portal web i recursos per als centres educatius participants en les jornades de 
 
 ## Recursos disponibles
 
-- `index.html`: informació general, calendari per zones, imatge del calendari compartida per l'organització, cartells i FAQ.
+- `index.html`: informació general, calendari per zones, imatge original del calendari en alta resolució, 1748 × 1240, cartells i informació pràctica.
 - `comunicacio.html`: circular a les famílies i missatges per WhatsApp i xarxes, preparats per copiar i personalitzar.
 - `poster-centre.html`: **Poster del Coneix**, editor en línia exclusivament vertical A3. Fotografia protagonista, Infantil/Primària/Secundària, quatre paletes cromàtiques i enquadrament ajustable; els tres logotips institucionals són petits i apareixen automàticament al peu.
 - `cartells/`: sis cartells vectorials segons zona, etapa, data i equipament. Ordre de les parts de la jornada: **Coneix · Descobreix · Pregunta**.
