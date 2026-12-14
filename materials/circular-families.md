@@ -15,7 +15,7 @@ La proposta ofereix un espai de trobada per conèixer diversos projectes educati
 - Horari: **15.30 a 17 h**
 - Informació d'assistència: **[ENLLAÇ OFICIAL PENDENT DE CONFIRMAR]**
 
-La trobada s'organitzarà en tres moments: **Coneix · Pregunta · Descobreix**. Esperem que sigui una oportunitat per compartir inquietuds i conèixer millor l'oferta educativa del territori.
+La trobada s'organitzarà en tres moments: **Coneix · Descobreix · Pregunta**. Esperem que sigui una oportunitat per compartir inquietuds i conèixer millor l'oferta educativa del territori.
 
 Us hi esperem!
 
