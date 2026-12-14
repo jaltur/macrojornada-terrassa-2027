@@ -1,10 +1,10 @@
 # Model de comunicació per a les famílies
 
-**Assumpte: Macrojornada de portes obertes Terrassa 2027**
+**Assumpte: Jornades de portes obertes de la ciutat Terrassa 2027**
 
 Benvolgudes famílies,
 
-Aquest gener, Terrassa organitza la **Macrojornada de portes obertes**, una iniciativa compartida per ajudar les famílies a conèixer els centres educatius de la ciutat en dos moments clau: l'inici de l'escolarització a I3 i el pas a 1r d'ESO.
+Aquest gener, Terrassa organitza la **Jornades de portes obertes de la ciutat Terrassa 2027**, una iniciativa compartida per ajudar les famílies a conèixer els centres educatius de la ciutat en dos moments clau: l'inici de l'escolarització a I3 i el pas a 1r d'ESO.
 
 La proposta ofereix un espai de trobada per conèixer diversos projectes educatius, plantejar preguntes i conversar directament amb els equips dels centres. **No substitueix les portes obertes de cada escola o institut: les complementa.**
 
