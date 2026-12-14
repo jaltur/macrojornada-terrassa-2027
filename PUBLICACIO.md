@@ -1,21 +1,22 @@
-# Publicació del portal
+# Publicació de les Jornades de portes obertes de la ciutat Terrassa 2027
 
-Aquest repositori és **privat**. Els fitxers HTML ja permeten configurar un portal de GitHub Pages.
+Repositori públic: https://github.com/jaltur/macrojornada-terrassa-2027
 
-## Si el compte permet GitHub Pages amb repositoris privats
+URL prevista/activa de GitHub Pages (segons estat de desplegament): https://jaltur.github.io/macrojornada-terrassa-2027/
 
-1. Obriu `Settings` del repositori.
-2. A la barra lateral, seleccioneu `Pages`.
-3. A `Build and deployment`, trieu `Deploy from a branch`.
-4. Seleccioneu la branca `main` i la carpeta `/ (root)`, i deseu els canvis.
-5. Quan GitHub confirmi la publicació, verifiqueu l'enllaç des d'una finestra privada del navegador.
+## Configuració GitHub Pages
 
-L'adreça prevista, un cop s'hagi activat Pages, és `https://jaltur.github.io/macrojornada-terrassa-2027/`. No considereu el portal publicat fins que GitHub n'indiqui l'estat i el web respongui correctament.
+A `Settings → Pages`, seleccioneu `Deploy from a branch`, `main`, `/ (root)`. El repositori és **públic**.
 
-**Atenció:** una pàgina de GitHub Pages publicada és accessible públicament, encara que el repositori sigui privat. En un compte GitHub Free, Pages per a repositoris privats no està disponible. Per mantenir privat el repositori, caldrà un pla compatible (per exemple GitHub Pro) o una plataforma alternativa compatible amb repositoris privats.
+## Abans de distribuir l'enllaç
 
-## Estat dels materials
+1. Obriu el web en una finestra d'incògnit.
+2. Reviseu la imatge del calendari i les dades de les sis jornades.
+3. Proveu el **Poster del Coneix** amb una foto i les quatre paletes; imprimiu-lo en A3 vertical.
+4. A Canva, convertiu el disseny del **Poster del Descobreix** en un enllaç de plantilla, perquè els centres facin la seva còpia. L'enllaç d'edició actual no està confirmat com a públic ni com a plantilla.
+5. Reviseu i valideu els logotips institucionals abans de la difusió.
+6. No publiqueu dades personals ni continguts privats en aquest repositori públic.
 
-Ja disponibles al web: calendari, FAQ, textos per a famílies i editor del pòster del centre. **Pendent de pujar:** els arxius Word, PowerPoint, logotips i altres recursos gràfics del kit original.
+El menú de recursos del web mostra circular, WhatsApp i xarxes, Poster del Coneix i Poster del Descobreix, sense targeta de codis QR.
 
-No incorporeu codis QR de participació sense enllaços oficials verificats.
+**Ordre de jornada:** Coneix · Pregunta · Descobreix.
