@@ -1,7 +1,7 @@
 # Missatges preparats per als centres
 
 ## WhatsApp i canals de famílies
-🏫 **Macrojornada de portes obertes Terrassa 2027**
+🏫 **Jornades de portes obertes de la ciutat Terrassa 2027**
 
 Una ciutat. Moltes escoles. Dues etapes clau.
 
@@ -16,7 +16,7 @@ Vine a conèixer els centres educatius, plantejar dubtes i conversar amb els equ
 ℹ️ **[ENLLAÇ D'INFORMACIÓ OFICIAL]**
 
 ## Publicació per a xarxes
-**MACROJORNADA DE PORTES OBERTES TERRASSA 2027**
+**JORNADES DE PORTES OBERTES DE LA CIUTAT TERRASSA 2027**
 
 Descobreix els projectes educatius de la teva zona, pregunta allò que t'interessa i conversa amb els centres.
 
@@ -27,4 +27,4 @@ Coneix · Pregunta · Descobreix
 #TerrassaEducadora #PortesObertesTerrassa
 
 ## Recordatori breu
-Famílies! Us recordem que el **[DATA]** se celebra la Macrojornada de portes obertes de **[ZONA I ETAPA]** a **[EQUIPAMENT]**, de **15.30 a 17 h**. Consulteu les indicacions oficials d'assistència abans de venir: **[ENLLAÇ]**.
+Famílies! Us recordem que el **[DATA]** se celebra la Jornades de portes obertes de la ciutat Terrassa 2027 de **[ZONA I ETAPA]** a **[EQUIPAMENT]**, de **15.30 a 17 h**. Consulteu les indicacions oficials d'assistència abans de venir: **[ENLLAÇ]**.
