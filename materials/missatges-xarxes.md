@@ -9,7 +9,7 @@ Vine a conèixer els centres educatius, plantejar dubtes i conversar amb els equ
 
 📅 **[DATA]** · 📍 **[EQUIPAMENT]** · 🕒 **15.30–17 h**
 
-**Coneix · Pregunta · Descobreix**
+**Coneix · Descobreix · Pregunta**
 
 És una trobada que complementa les portes obertes de cada centre.
 
@@ -22,7 +22,7 @@ Descobreix els projectes educatius de la teva zona, pregunta allò que t'interes
 
 📅 [DATA] · 📍 [LLOC] · 🕒 15.30–17 h
 
-Coneix · Pregunta · Descobreix
+Coneix · Descobreix · Pregunta
 
 #TerrassaEducadora #PortesObertesTerrassa
 
