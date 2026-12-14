@@ -1,28 +1,30 @@
 # Jornades de portes obertes de la ciutat Terrassa 2027
 
-**Portal de recursos per als centres educatius de Terrassa.**
+Portal web i recursos per als centres educatius participants en les jornades de gener de 2027.
 
-**Estat actual:** el repositori és **privat**. Els fitxers HTML estan preparats, però la publicació a GitHub Pages encara necessita activar-se des de Settings → Pages i un pla de GitHub compatible amb Pages per a repositoris privats.
+**Web públic:** https://jaltur.github.io/macrojornada-terrassa-2027/
 
-## Recursos disponibles al repositori
+## Recursos disponibles
 
-- `index.html`: portal de la Jornades de portes obertes, amb calendari i preguntes freqüents.
-- `comunicacio.html`: circular a les famílies, text per a WhatsApp, xarxes i recordatori (amb botons per copiar).
-- `poster-centre.html`: editor de pòster d'identitat versió 2 amb els 3 logos institucionals, imatge, QR opcional verificat, exportació A3 i vista de projecció A3 vertical.
-- `cartells/`: sis cartells vectorials SVG corregits per zones amb textos sense superposicions i els 3 logos institucionals incrustats.
-- `materials/`: models de text i orientacions d'ús dels QR.
-- `PUBLICACIO.md`: instruccions per configurar GitHub Pages.
+- `index.html`: informació general, calendari per zones, imatge del calendari compartida per l'organització, cartells i FAQ.
+- `comunicacio.html`: circular a les famílies i missatges per WhatsApp i xarxes, preparats per copiar i personalitzar.
+- `poster-centre.html`: **Poster del Coneix**, editor en línia exclusivament vertical A3. Fotografia protagonista, Infantil/Primària/Secundària, quatre paletes cromàtiques i enquadrament ajustable; els tres logotips institucionals són petits i apareixen automàticament al peu.
+- `cartells/`: sis cartells vectorials segons zona, etapa, data i equipament. Ordre de les parts de la jornada: **Coneix · Pregunta · Descobreix**.
+- `assets/calendari-jornades-terrassa.svg`: còpia visual optimitzada de la imatge del calendari facilitada per l'organització.
+- `assets/logos/`: logotips vectoritzats des dels originals, incorporats als cartells i al pòster del Coneix.
+- **Poster del Descobreix (Canva):** https://www.canva.com/design/DAHdsY1YUTU/-28YraNJ0FU8uC_kRZzXTQ/edit
 
-## Encara pendents de càrrega
+## Abans d'enviar el portal als centres
 
-Els documents **PowerPoint (.pptx) i Word (.docx)** del kit institucional encara estan pendents de càrrega. Els tres logotips institucionals s'han reconstruït en format vectorial SVG a partir dels originals facilitats per l'organització, i són a `assets/logos/`. Els sis cartells i el pòster dels centres inclouen directament aquests traçats SVG, perquè no es pixelin en ampliar o imprimir. Abans de fer una distribució institucional definitiva convé validar-ne l'aplicació amb el manual d'identitat visual de cada institució.
+- Revisar que els materials i les dades del calendari siguin correctes.
+- A Canva, configurar l'**enllaç de plantilla** de manera que cada centre faci una còpia pròpia; l'enllaç d'edició del disseny original no garanteix aquest comportament.
+- Validar l'aplicació dels logotips amb les normes institucionals.
+- Els fitxers Word i PowerPoint del kit inicial continuen pendents de càrrega.
 
-Tampoc s'han incorporat codis QR de participació sense enllaços oficials verificats.
+## Calendari
 
-## Privacitat
+- Infantil i primària: 14 de gener (zona 4), 19 de gener (zona 3), 20 de gener (zona 1) i 21 de gener (zona 2).
+- Secundària: 25 de gener (zona Nord) i 26 de gener (zona Sud).
+- Horari de totes les sessions: **15.30–17 h**.
 
-Mantenir el repositori privat **no implica que la web publicada sigui privada**: amb GitHub Pages públic, qualsevol persona amb l'adreça del web pot consultar els continguts publicats. Eviteu publicar-hi dades personals, formularis sense validar o informació interna.
-
-## Data
-
-Jornades del **14 al 26 de gener de 2027**, segons etapa i zona, de **15.30 a 17 h**.
+Aquest repositori és **públic**. No hi publiqueu dades personals de les famílies ni fotografies identificables d'infants sense autorització.
