@@ -1,4 +1,4 @@
-# Macrojornada de portes obertes Terrassa 2027
+# Jornades de portes obertes de la ciutat Terrassa 2027
 
 **Portal de recursos per als centres educatius de Terrassa.**
 
@@ -6,9 +6,9 @@
 
 ## Recursos disponibles al repositori
 
-- `index.html`: portal de la Macrojornada, amb calendari i preguntes freqüents.
+- `index.html`: portal de la Jornades de portes obertes, amb calendari i preguntes freqüents.
 - `comunicacio.html`: circular a les famílies, text per a WhatsApp, xarxes i recordatori (amb botons per copiar).
-- `poster-centre.html`: editor de pòster d'identitat versió 2 amb els 3 logos institucionals, imatge, QR opcional verificat, exportació A3 i vista de projecció 16:9.
+- `poster-centre.html`: editor de pòster d'identitat versió 2 amb els 3 logos institucionals, imatge, QR opcional verificat, exportació A3 i vista de projecció A3 vertical.
 - `cartells/`: sis cartells vectorials SVG corregits per zones amb textos sense superposicions i els 3 logos institucionals incrustats.
 - `materials/`: models de text i orientacions d'ús dels QR.
 - `PUBLICACIO.md`: instruccions per configurar GitHub Pages.
