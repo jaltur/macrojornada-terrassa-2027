@@ -19,4 +19,4 @@ A `Settings → Pages`, seleccioneu `Deploy from a branch`, `main`, `/ (root)`. 
 
 El menú de recursos del web mostra circular, WhatsApp i xarxes, Poster del Coneix i Poster del Descobreix, sense targeta de codis QR.
 
-**Ordre de jornada:** Coneix · Pregunta · Descobreix.
+**Ordre de jornada:** Coneix · Descobreix · Pregunta.
