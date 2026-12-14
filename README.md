@@ -8,14 +8,14 @@
 
 - `index.html`: portal de la Macrojornada, amb calendari i preguntes freqüents.
 - `comunicacio.html`: circular a les famílies, text per a WhatsApp, xarxes i recordatori (amb botons per copiar).
-- `poster-centre.html`: editor de pòster d'identitat del centre, personalitzable amb imatge i textos; impressió en A3.
-- `cartells/`: sis cartells vectorials SVG segons zona, etapa, data i equipament.
+- `poster-centre.html`: editor de pòster d'identitat versió 2 amb els 3 logos institucionals, imatge, QR opcional verificat, exportació A3 i vista de projecció 16:9.
+- `cartells/`: sis cartells vectorials SVG corregits per zones amb textos sense superposicions i els 3 logos institucionals incrustats.
 - `materials/`: models de text i orientacions d'ús dels QR.
 - `PUBLICACIO.md`: instruccions per configurar GitHub Pages.
 
 ## Encara pendents de càrrega
 
-Els fitxers **PowerPoint (.pptx) i Word (.docx)** del kit institucional, les il·lustracions i **els tres fitxers originals dels logotips** no s'han pujat encara al repositori. Els cartells SVG incorporen provisionalment les denominacions institucionals en text, no els logotips gràfics originals.
+Els documents **PowerPoint (.pptx) i Word (.docx)** del kit institucional encara estan pendents de càrrega. Els tres logotips institucionals aportats per l'organització s'han incorporat al repositori en una versió gràfica optimitzada a `assets/logos/`, i apareixen automàticament als sis cartells i al pòster dels centres.
 
 Tampoc s'han incorporat codis QR de participació sense enllaços oficials verificats.
 
