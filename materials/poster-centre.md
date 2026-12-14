@@ -1,4 +1,4 @@
-# Pòster d'identitat del centre
+# Pòster del Coneix — plantilla vertical A3
 
 ## Títol
 **[NOM DEL CENTRE EDUCATIU]**
@@ -17,10 +17,13 @@
 ## Intervenció oral «Coneix»
 Prepareu una intervenció de **60 segons**, centrada en una sola imatge i una idea essencial. Eviteu presentacions llargues.
 
-## Versions recomanades
-- **A3 vertical** per imprimir.
-- **16:9 horitzontal** per projectar.
+## Format i personalització
+- **Només A3 vertical** per imprimir o desar en PDF.
+- Fotografia del centre com a element protagonista.
+- Selector d'etapa: **Infantil, Primària o Secundària**.
+- Quatre paletes cromàtiques i opcions d'enquadrament.
+- Logotips institucionals petits a la part inferior.
 
-Utilitzeu els mateixos continguts en els dos formats. Demaneu permís per a qualsevol fotografia d'alumnat que pugui identificar persones.
+Accediu a l'editor online: `poster-centre.html`. Demaneu permís per a qualsevol fotografia d'alumnat que pugui identificar persones.
 
 *Les plantilles PowerPoint editables estan pendents de càrrega al repositori.*
