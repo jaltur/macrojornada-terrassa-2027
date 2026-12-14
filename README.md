@@ -15,7 +15,7 @@
 
 ## Encara pendents de càrrega
 
-Els documents **PowerPoint (.pptx) i Word (.docx)** del kit institucional encara estan pendents de càrrega. Els tres logotips institucionals aportats per l'organització s'han incorporat al repositori en una versió gràfica optimitzada a `assets/logos/`, i apareixen automàticament als sis cartells i al pòster dels centres.
+Els documents **PowerPoint (.pptx) i Word (.docx)** del kit institucional encara estan pendents de càrrega. Els tres logotips institucionals s'han reconstruït en format vectorial SVG a partir dels originals facilitats per l'organització, i són a `assets/logos/`. Els sis cartells i el pòster dels centres inclouen directament aquests traçats SVG, perquè no es pixelin en ampliar o imprimir. Abans de fer una distribució institucional definitiva convé validar-ne l'aplicació amb el manual d'identitat visual de cada institució.
 
 Tampoc s'han incorporat codis QR de participació sense enllaços oficials verificats.
 
